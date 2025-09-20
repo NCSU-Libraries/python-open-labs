@@ -1,51 +1,189 @@
-# Python Open Labs
+# Python Open Labs with Polars
 
-These materials provide an introduction to core concepts for working with data in Python using the pandas data analysis library and were originally used for instructor-led open lab sessions. Each open lab consisted of a guided activity covering specific concepts followed by extended open time for self-guided practice using datasets and activities provided by the instructors. During open time participants had access to instructors and peers for questions and support.
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![Python](https://img.shields.io/badge/Python-3.8%2B-blue.svg)](https://python.org)
+[![Polars](https://img.shields.io/badge/Polars-Latest-green.svg)](https://pola.rs)
 
-## Open Lab 1: Reading, exploring, and writing data with Pandas
+A comprehensive collection of hands-on Python data science labs using **Polars**, a modern, high-performance data manipulation library. These materials provide an introduction to core concepts for working with data in Python and were originally designed for instructor-led open lab sessions.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ncsu-libraries-data-vis/python-open-labs/blob/main/Open_Lab_1_reading_exploring_and_writing_data_with_pandas/Open_Lab_1_reading_exploring_and_writing_data_with_pandas.ipynb)
+## 🚀 What is Polars?
 
-In this lab we will cover an introduction to the Pandas library, including methods for reading, exploring, and writing various data formats such as tab-delimited files, Excel files, and JSON files with Pandas.
+Polars is a blazingly fast DataFrame library implemented in Rust with Python bindings. It offers:
+- **10-100x faster** than pandas for many operations
+- **Lazy evaluation** for optimal performance
+- **Expression-based API** for intuitive data manipulation
+- **Memory efficient** with automatic query optimization
 
-To create a copy of the workshop materials, and run the code, click the "Open in Colab" button above, while signed in to a Google account. With the Colab notebook open, click the "Copy to Drive" button to make a copy attached to your own Google account.
+## 📚 Lab Overview
 
-## Open Lab 2: Working with multiple datasets in pandas
+Each lab consists of guided activities covering specific concepts followed by extended open time for self-guided practice. All labs include:
+- Interactive Jupyter notebooks
+- Real-world datasets from the Museum of Modern Art (MoMA)
+- Hands-on exercises and challenges
+- Solutions and filled notebooks
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ncsu-libraries-data-vis/python-open-labs/blob/main/Open_Lab_2_working_with_multiple_datasets_in_pandas/Open_Lab_2_working_with_multiple_datasets_in_pandas.ipynb)
+## 🎯 Lab Series
 
-In this lab we will cover basic pandas methods for loading, combining, and preparing different types of datasets for analyses with pandas.
+### Lab 1: Reading, Exploring, and Writing Data
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ncsu-libraries-data-vis/python-open-labs/blob/main/Open_Lab_1_reading_exploring_and_writing_data_with_polars/Open_Lab_1_reading_exploring_and_writing_data_with_polars.ipynb)
 
-To create a copy of the workshop materials, and run the code, click the "Open in Colab" button above, while signed in to a Google account. With the Colab notebook open, click the "Copy to Drive" button to make a copy attached to your own Google account.
+**Topics Covered:**
+- Introduction to Polars DataFrames
+- Reading various data formats (CSV, Excel, JSON)
+- Basic data exploration and inspection
+- Writing data to different formats
 
-## Open Lab 3: Data wrangling with pandas
+**Skills Developed:**
+- Data loading and inspection
+- Understanding data structure and types
+- Basic data manipulation
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ncsu-libraries-data-vis/python-open-labs/blob/main/Open_Lab_3_data_wrangling_with_pandas/Open_Lab_3_data_wrangling_with_pandas.ipynb)
+---
 
-In this lab we will cover basic pandas methods for normalizing values, modifying data, dealing with missing data, and working with strings and dates.
+### Lab 2: Working with Multiple Datasets
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ncsu-libraries-data-vis/python-open-labs/blob/main/Open_Lab_2_working_with_multiple_datasets_in_polars/Open_Lab_2_working_with_multiple_datasets_in_polars.ipynb)
 
-To create a copy of the workshop materials, and run the code, click the "Open in Colab" button above, while signed in to a Google account. With the Colab notebook open, click the "Copy to Drive" button to make a copy attached to your own Google account.
+**Topics Covered:**
+- Loading multiple datasets
+- Data joining and merging operations
+- Combining datasets effectively
+- Data preparation for analysis
 
-## Open Lab 4: Exploratory analysis with pandas
+**Skills Developed:**
+- Data integration techniques
+- Understanding different join types
+- Dataset combination strategies
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ncsu-libraries-data-vis/python-open-labs/blob/main/Open_Lab_4_exploratory_analysis_with_pandas/Open_Lab_4_exploratory_analysis_with_pandas.ipynb)
+---
 
-In this lab we will cover common exploratory analysis methods such as calculating summary statistics and aggregating and grouping data using pandas.
+### Lab 3: Data Wrangling
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ncsu-libraries-data-vis/python-open-labs/blob/main/Open_Lab_3_data_wrangling_with_polars/Open_Lab_3_data_wrangling_with_polars.ipynb)
 
-To create a copy of the workshop materials, and run the code, click the "Open in Colab" button above, while signed in to a Google account. With the Colab notebook open, click the "Copy to Drive" button to make a copy attached to your own Google account.
+**Topics Covered:**
+- Data cleaning and normalization
+- Handling missing values
+- String manipulation and text processing
+- Date and time operations
+- Data transformation techniques
 
-## Open Lab 5: Visualization with pandas
+**Skills Developed:**
+- Data cleaning workflows
+- Missing data strategies
+- Text and date processing
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ncsu-libraries-data-vis/python-open-labs/blob/main/Open_Lab_5_visualization_with_pandas/Open_Lab_5_visualization_with_pandas.ipynb)
+---
 
-In this lab we will cover how to use the pandas library with the visualization library matplotlib and other visualization libraries for exploring data.
+### Lab 4: Exploratory Data Analysis
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ncsu-libraries-data-vis/python-open-labs/blob/main/Open_Lab_4_exploratory_analysis_with_polars/Open_Lab_4_exploratory_analysis_with_polars.ipynb)
 
-To create a copy of the workshop materials, and run the code, click the "Open in Colab" button above, while signed in to a Google account. With the Colab notebook open, click the "Copy to Drive" button to make a copy attached to your own Google account.
+**Topics Covered:**
+- Summary statistics and descriptive analysis
+- Data aggregation and grouping
+- Statistical analysis with Polars
+- Pattern discovery and insights
 
-## Credits
+**Skills Developed:**
+- Exploratory data analysis
+- Statistical thinking
+- Data summarization techniques
 
-These materials were developed by Claire Cahoon and Walt Gurley at the NC State University Libraries, adapted from previous workshop materials by Scott Bailey and Simon Wiles, of Stanford Libraries.
+---
 
-The data used in this workshop consist of modified subsets of the Museum of Modern Art's (MoMA) research datasets representing all of the works and artists that have been accessioned into MoMA’s collection and cataloged in their database. The original datasets were accessed via the [MoMA collection GitHub repository](https://github.com/MuseumofModernArt/collection) ![DOI](https://zenodo.org/badge/doi/10.5281/zenodo.4408594.svg).
+### Lab 5: Data Visualization
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ncsu-libraries-data-vis/python-open-labs/blob/main/Open_Lab_5_visualization_with_polars/Open_Lab_5_visualization_with_polars.ipynb)
 
-The datasets used in these materials are accessible in the [NC State University Libraries Data & Visualization Teaching Datasets repository](https://github.com/ncsu-libraries-data-vis/teaching-datasets/tree/main/moma_data).
+**Topics Covered:**
+- Creating visualizations with matplotlib
+- Plot customization and styling
+- Multiple plot types and layouts
+- Integration with other visualization libraries
+
+**Skills Developed:**
+- Data visualization principles
+- Plot design and customization
+- Visual data exploration
+
+## 🛠️ Getting Started
+
+### Option 1: Google Colab (Recommended)
+Click any "Open in Colab" button above to run the notebooks directly in your browser. No setup required!
+
+### Option 2: Local Installation
+```bash
+# Clone the repository
+git clone https://github.com/ncsu-libraries-data-vis/python-open-labs.git
+cd python-open-labs
+
+# Install dependencies
+pip install polars matplotlib seaborn jupyter
+
+# Launch Jupyter
+jupyter notebook
+```
+
+### Option 3: Using Conda
+```bash
+# Create a new environment
+conda create -n polars-labs python=3.9
+conda activate polars-labs
+
+# Install Polars and dependencies
+conda install -c conda-forge polars matplotlib seaborn jupyter
+```
+
+## 📊 Datasets
+
+All labs use real-world datasets from the **Museum of Modern Art (MoMA)** collection, including:
+- Artwork information and metadata
+- Artist biographical data
+- Exhibition and acquisition records
+- Collection statistics
+
+These datasets are accessible in the [NC State University Libraries Data & Visualization Teaching Datasets repository](https://github.com/ncsu-libraries-data-vis/teaching-datasets/tree/main/moma_data).
+
+## 🎓 Learning Path
+
+**Beginner Path:**
+1. Start with Lab 1 to understand Polars basics
+2. Progress through Labs 2-3 for data manipulation skills
+3. Complete Labs 4-5 for analysis and visualization
+
+**Advanced Path:**
+- Jump to specific labs based on your interests
+- Use the filled notebooks as reference materials
+- Experiment with the datasets in your own projects
+
+## 🤝 Contributing
+
+We welcome contributions! Please feel free to:
+- Report issues or bugs
+- Suggest improvements
+- Submit pull requests
+- Share your solutions and extensions
+
+## 📄 License
+
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+
+## 👥 Credits
+
+**Original Authors:** Claire Cahoon and Walt Gurley (NC State University Libraries)
+
+**Adapted from:** Previous workshop materials by Scott Bailey and Simon Wiles (Stanford Libraries)
+
+**Data Source:** Museum of Modern Art (MoMA) collection datasets
+- Original datasets: [MoMA collection GitHub repository](https://github.com/MuseumofModernArt/collection)
+- [![DOI](https://zenodo.org/badge/doi/10.5281/zenodo.4408594.svg)](https://doi.org/10.5281/zenodo.4408594)
+
+## 🔗 Related Resources
+
+- [Polars Documentation](https://pola.rs/)
+- [Polars User Guide](https://pola.rs/user-guide/)
+- [Polars API Reference](https://pola.rs/py-polars/html/reference/)
+- [NC State Libraries Data & Visualization Services](https://www.lib.ncsu.edu/data-visualization)
+
+---
+
+**Ready to start your data science journey with Polars?** 🚀
+
+Choose any lab above and click "Open in Colab" to begin!
