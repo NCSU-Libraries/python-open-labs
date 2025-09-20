@@ -25,7 +25,7 @@ Each lab consists of guided activities covering specific concepts followed by ex
 ## 🎯 Lab Series
 
 ### Lab 1: Reading, Exploring, and Writing Data
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ncsu-libraries-data-vis/python-open-labs/blob/main/Open_Lab_1_reading_exploring_and_writing_data_with_polars/Open_Lab_1_reading_exploring_and_writing_data_with_polars.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/NCSU-Libraries/python-open-labs/blob/polars/Open_Lab_1_reading_exploring_and_writing_data_with_polars/Open_Lab_1_reading_exploring_and_writing_data_with_polars.ipynb)
 
 **Topics Covered:**
 - Introduction to Polars DataFrames
@@ -41,7 +41,7 @@ Each lab consists of guided activities covering specific concepts followed by ex
 ---
 
 ### Lab 2: Working with Multiple Datasets
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ncsu-libraries-data-vis/python-open-labs/blob/main/Open_Lab_2_working_with_multiple_datasets_in_polars/Open_Lab_2_working_with_multiple_datasets_in_polars.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/NCSU-Libraries/python-open-labs/blob/polars/Open_Lab_2_working_with_multiple_datasets_in_polars/Open_Lab_2_working_with_multiple_datasets_in_polars.ipynb)
 
 **Topics Covered:**
 - Loading multiple datasets
@@ -57,7 +57,7 @@ Each lab consists of guided activities covering specific concepts followed by ex
 ---
 
 ### Lab 3: Data Wrangling
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ncsu-libraries-data-vis/python-open-labs/blob/main/Open_Lab_3_data_wrangling_with_polars/Open_Lab_3_data_wrangling_with_polars.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/NCSU-Libraries/python-open-labs/blob/polars/Open_Lab_3_data_wrangling_with_polars/Open_Lab_3_data_wrangling_with_polars.ipynb)
 
 **Topics Covered:**
 - Data cleaning and normalization
@@ -74,7 +74,7 @@ Each lab consists of guided activities covering specific concepts followed by ex
 ---
 
 ### Lab 4: Exploratory Data Analysis
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ncsu-libraries-data-vis/python-open-labs/blob/main/Open_Lab_4_exploratory_analysis_with_polars/Open_Lab_4_exploratory_analysis_with_polars.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/NCSU-Libraries/python-open-labs/blob/polars/Open_Lab_4_exploratory_analysis_with_polars/Open_Lab_4_exploratory_analysis_with_polars.ipynb)
 
 **Topics Covered:**
 - Summary statistics and descriptive analysis
@@ -90,7 +90,7 @@ Each lab consists of guided activities covering specific concepts followed by ex
 ---
 
 ### Lab 5: Data Visualization
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ncsu-libraries-data-vis/python-open-labs/blob/main/Open_Lab_5_visualization_with_polars/Open_Lab_5_visualization_with_polars.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/NCSU-Libraries/python-open-labs/blob/polars/Open_Lab_5_visualization_with_polars/Open_Lab_5_visualization_with_polars.ipynb)
 
 **Topics Covered:**
 - Creating visualizations with matplotlib
@@ -111,7 +111,7 @@ Click any "Open in Colab" button above to run the notebooks directly in your bro
 ### Option 2: Local Installation
 ```bash
 # Clone the repository
-git clone https://github.com/ncsu-libraries-data-vis/python-open-labs.git
+git clone https://github.com/NCSU-Libraries/python-open-labs.git
 cd python-open-labs
 
 # Install dependencies
@@ -181,6 +181,25 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 - [Polars User Guide](https://pola.rs/user-guide/)
 - [Polars API Reference](https://pola.rs/py-polars/html/reference/)
 - [NC State Libraries Data & Visualization Services](https://www.lib.ncsu.edu/data-visualization)
+
+## 📝 Filled Notebooks (Solutions)
+
+For reference and learning, you can also access the completed versions of all notebooks:
+
+### Lab 1: Reading, Exploring, and Writing Data
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/NCSU-Libraries/python-open-labs/blob/polars/Open_Lab_1_reading_exploring_and_writing_data_with_polars/filled_Open_Lab_1_reading_exploring_and_writing_data_with_polars.ipynb)
+
+### Lab 2: Working with Multiple Datasets
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/NCSU-Libraries/python-open-labs/blob/polars/Open_Lab_2_working_with_multiple_datasets_in_polars/filled_Open_Lab_2_working_with_multiple_datasets_in_polars.ipynb)
+
+### Lab 3: Data Wrangling
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/NCSU-Libraries/python-open-labs/blob/polars/Open_Lab_3_data_wrangling_with_polars/filled_Open_Lab_3_data_wrangling_with_polars.ipynb)
+
+### Lab 4: Exploratory Data Analysis
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/NCSU-Libraries/python-open-labs/blob/polars/Open_Lab_4_exploratory_analysis_with_polars/filled_Open_Lab_4_exploratory_analysis_with_polars.ipynb)
+
+### Lab 5: Data Visualization
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/NCSU-Libraries/python-open-labs/blob/polars/Open_Lab_5_visualization_with_polars/filled_Open_Lab_5_visualization_with_polars.ipynb)
 
 ---
 
